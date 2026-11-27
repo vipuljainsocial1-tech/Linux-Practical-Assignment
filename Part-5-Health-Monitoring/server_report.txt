@@ -1,0 +1,15 @@
+Server health report | 2026-11-27T01:32:01+00:00
+Hostname: ubuntu-lab
+Uptime: up 14 minutes
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       8.7G  1.8G  7.0G  20% /
+OK: root filesystem is 20% used
+Available memory: 1.1Gi
+Top five processes by CPU (lifetime average)
+    PID COMMAND         %CPU
+   3571 ps               142
+   3572 sed             42.8
+   3555 bash            16.2
+   3553 cron             8.5
+   3568 sleep            8.3
+Running: cron

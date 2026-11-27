@@ -1,0 +1,1 @@
+0 9 * * * /home/student/Linux-Practical-Assignment/Part-5-Health-Monitoring/server_health.sh cron >/dev/null
