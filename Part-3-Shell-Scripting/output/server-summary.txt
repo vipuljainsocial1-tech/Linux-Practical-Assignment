@@ -1,0 +1,4 @@
+ERROR 4
+WARNING 3
+INFO 5
+ALERT: more than 3 ERROR entries
