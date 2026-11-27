@@ -1,0 +1,19 @@
+# Run in Bash from the repository root on a fresh lab VM.
+set -eu
+repo=$PWD
+test ! -e /opt/company
+sudo mkdir /opt/company
+sudo chown "$USER:$(id -gn)" /opt/company
+chmod 755 /opt/company
+cd /opt/company
+mkdir logs backup scripts config
+touch logs/{access,audit,worker,queue,startup}.log
+touch logs/application.log
+cp logs/application.log backup/application.log
+mv logs/application.log logs/app-2026.log
+mv logs/audit.log backup/
+pwd
+find . -type f -name '*.log' | sort
+ls -ld . logs backup scripts config
+ls -lR /opt/company > "$repo/Part-1-Basic-Linux/directory_listing.txt"
+cat "$repo/Part-1-Basic-Linux/directory_listing.txt"

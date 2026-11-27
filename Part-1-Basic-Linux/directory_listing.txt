@@ -1,0 +1,25 @@
+/opt/company:
+total 16
+drwxrwxr-x 2 student student 4096 Nov 27 01:29 backup
+drwxrwxr-x 2 student student 4096 Nov 27 01:29 config
+drwxrwxr-x 2 student student 4096 Nov 27 01:29 logs
+drwxrwxr-x 2 student student 4096 Nov 27 01:29 scripts
+
+/opt/company/backup:
+total 0
+-rw-rw-r-- 1 student student 0 Nov 27 01:29 application.log
+-rw-rw-r-- 1 student student 0 Nov 27 01:29 audit.log
+
+/opt/company/config:
+total 0
+
+/opt/company/logs:
+total 0
+-rw-rw-r-- 1 student student 0 Nov 27 01:29 access.log
+-rw-rw-r-- 1 student student 0 Nov 27 01:29 app-2026.log
+-rw-rw-r-- 1 student student 0 Nov 27 01:29 queue.log
+-rw-rw-r-- 1 student student 0 Nov 27 01:29 startup.log
+-rw-rw-r-- 1 student student 0 Nov 27 01:29 worker.log
+
+/opt/company/scripts:
+total 0
