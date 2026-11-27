@@ -59,8 +59,6 @@ Pass the kernel process name as shown by `ps -e -o comm=`. Each successful run r
 
 ## Execution reflections
 
-These answers describe the AI-assisted run.
-
 - **Most difficult task.** The disk incident required identifying the correct filesystem, placing the archive on a different mount and verifying its contents before freeing space. Root itself had ample capacity.
 - **Concept for further practice.** CPU attribution across sampling intervals. In the captured snapshot, the measurement tools briefly topped the process ranking while the interval samples showed 99% idle CPU.
 - **Symptom versus cause.** Failed login was the reported symptom. Invalid credentials, refused connections, a timeout and pool exhaustion were observed. The log supports investigating authentication and connectivity. It does not establish which component first failed.
