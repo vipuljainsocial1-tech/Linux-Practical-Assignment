@@ -1,0 +1,5 @@
+10:03:20 ERROR Invalid database credentials
+10:04:30 ERROR Database connection refused
+10:06:50 ERROR Database connection timeout
+10:08:20 ERROR Connection pool exhausted
+10:10:40 ERROR Database connection refused
