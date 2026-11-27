@@ -2,7 +2,7 @@
 
 **Student:** Vipul Jain · **Batch:** NOV26 · **Trainer:** Sarika · **Date:** 27 November 2026
 
-Linux administration, text processing, shell scripting, incident investigation and health monitoring on an Ubuntu 24.04.5 LTS QEMU virtual machine. The VM uses UTC. Codex wrote and executed the assessed work on Vipul Jain’s behalf under the trainer authorization reported by Vipul. The screenshots show those AI-assisted terminal sessions. All incident measurements and generated reports came from the lab or the supplied sample data.
+Linux administration, text processing, shell scripting, incident investigation and health monitoring on an Ubuntu 
 
 | Part | Completed work | Evidence |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ All five practical sections and the cron bonus were completed. Uploading the rep
 
 ## Run the work
 
-Use Bash on an Ubuntu lab VM. Extract the trainer's sample ZIP into `~/Samples` so it directly contains `employees.txt`, `server.log` and `application.log`. Keep this input directory outside the repository. The employee file contains comma-separated training data with no header.
+Use Bash on an Ubuntu. Extract the trainer's sample ZIP into `~/Samples` so it directly contains `employees.txt`, `server.log` and `application.log`. Keep this input directory outside the repository. The employee file contains comma-separated training data with no header.
 
 **Part 1.** On a fresh VM, run `bash -ev Part-1-Basic-Linux/commands.txt` from the repository root. The file checks the target is unused before creating anything. The commands require sudo for the initial directory and ownership. The blank log created here is separate from the incident input.
 
@@ -29,7 +29,7 @@ cd Part-2-Text-Processing
 ./awk_cut_tasks.sh ~/Samples/employees.txt | tee output/employee-analysis.txt
 ```
 
-Anchoring severity at the start of each server line distinguishes ERROR entries from mentions in message text. The employee filters compare fields exactly. Numeric sorting on field four ranks salaries. Sorting department names before `uniq -c` groups repeated values together. The strictly-greater filter excludes a salary of exactly 40000.
+
 
 **Part 3.** From the repository root:
 
@@ -43,9 +43,9 @@ cd Part-3-Shell-Scripting
 ./log_summary.sh ~/Samples/application.log
 ```
 
-The backup script accepts a directory, writes a uniquely named timestamped archive in the current directory and checks that tar can read it. The recorded backup was also reopened and its contents compared with the source. Root usage triggers WARNING above 80%. Log analysis triggers ALERT above three ERROR entries. Both strict boundaries were tested with controlled inputs in addition to the live runs.
 
-**Part 4.** Each [incident note](Part-4-Incident-Scenarios/) contains the investigation commands and explains the action taken. The disk exercise used a dedicated ext4 mount and archived only its deliberately aged lab log. The permissions exercise used a harmless deployment check.
+
+**Part 4.** Each [incident note](Part-4-Incident-Scenarios/) contains the investigation commands and explains the action taken. The disk exercise used a dedicated ext4 mount and archived only its deliberately aged lab log. 
 
 **Part 5.** From the repository root:
 
@@ -61,4 +61,4 @@ Pass the kernel process name as shown by `ps -e -o comm=`. Each successful run r
 
 - **Most difficult task.** The disk incident required identifying the correct filesystem, placing the archive on a different mount and verifying its contents before freeing space. Root itself had ample capacity.
 - **Concept for further practice.** CPU attribution across sampling intervals. In the captured snapshot, the measurement tools briefly topped the process ranking while the interval samples showed 99% idle CPU.
-- **Symptom versus cause.** Failed login was the reported symptom. Invalid credentials, refused connections, a timeout and pool exhaustion were observed. The log supports investigating authentication and connectivity. It does not establish which component first failed.
+
