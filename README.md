@@ -2,7 +2,7 @@
 
 **Student:** Vipul Jain · **Batch:** NOV26 · **Trainer:** Sarika · **Date:** 27 November 2026
 
-Linux administration, text processing, shell scripting, incident investigation and health monitoring on an Ubuntu 
+Linux administration, text processing, shell scripting, incident investigation and health monitoring on an Ubuntu version (24.04.5 LTS)
 
 | Part | Completed work | Evidence |
 | --- | --- | --- |
